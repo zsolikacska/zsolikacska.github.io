@@ -85,6 +85,15 @@
       "path": "files/Forever/classes/mage.txt",
       "history": [
         {
+          "version": "v1.1.1",
+          "date": "2026-11-29",
+          "notes": [
+            "The Arcane Blast Bar is now bigger, and turns Red at 4 stacks.",
+            "Heating up vs Fully Heated, now stands out much more",
+            "The Proc Textures no longer overlap when running Heating up along with FoF or Missile Barrage"
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-11-28",
           "notes": [
@@ -102,6 +111,130 @@
             "Added Ticks to the Cast Bar for Blizzard",
             "Added Ticks to the Cast Bar for Arcane Missiles",
             "Added ICD for the Insight Enchant Proc"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/paladin.txt": {
+      "name": "Paladin",
+      "group": "Forever",
+      "path": "files/Forever/classes/paladin.txt",
+      "history": [
+        {
+          "version": "v1.1.0",
+          "date": "2026-11-29",
+          "notes": [
+            "Racial Icon #1 is now always offensive oriented. Racial Icon #2 is defensive.",
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Added a Proc Texture for Infusion of Light",
+            "Added a Pop-up Icon for Infusion of Light",
+            "Added a Proc Texture for Templar's Verdict. This shows when you have the Shield active for awareness",
+            "Added a Proc Texture for 3 stacks of Unleashed Wrath",
+            "NOTE: Both are enabled by Default. In the Custom Options, you can toggle either off.",
+            "Added One-Bar Healer Layout; which uses a predefined row of Icons, and no longer displays a Cooldown Bar below. Auras will instead appear in the Base Cooldowns for this. Note: Base Cooldowns [Healer] Now anchors to Base CDs [Healer] in the Anchors. So you can adjust those without it interfering with other spec layouts.",
+            "Fixed the Height of the Defensive CDs to match",
+            "Added missing Class Buffs; such as Iron Creed",
+            "Added Paladin Dungeon Set Proc Tracking",
+            "Added an ICD for Insight for Holy Paladins",
+            "The Bars have been slightly re-arranged.",
+            "Performance tweaks."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/warlock.txt": {
+      "name": "Warlock",
+      "group": "Forever",
+      "path": "files/Forever/classes/warlock.txt",
+      "history": [
+        {
+          "version": "v1.1.0",
+          "date": "2026-11-29",
+          "notes": [
+            "Racial Icon #1 is now always offensive oriented. Racial Icon #2 is defensive.",
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Added a Proc Texture for Decimation",
+            "The Proc Textures now have Custom Options; you can toggle them for each Spell.",
+            "Flame & Shadow have been removed from the Popup Group. They now appear in the Buffs, just above the main bar. They are now also always active when you are talented into Flame & Shadow; and have distinct borders, making it easier to keep the buffs up.",
+            "The Pop-up Icons now have Custom Options; you can toggle them for each spell.",
+            "The Soulstone Reminder will now hide when anyone in your Group has your Soulstone.",
+            "Removed the double SS reminder; which would cast it on yourself.",
+            "Fixed the Pet Reminder not appearing when talented into Demonic Pact properly.",
+            "Bane of Agony on the main bar, now works without issue, and will not bug out on Range or a static Icon. This REQUIRES ForeverAuras 1.4.20+.",
+            "Add Custom Option to choose which weapon stone reminders you get: Firestone, Spellstone, both or none.",
+            "Removed multiple Stone Reminder Auras which were unnecessary. Cleaned up to just 4 Auras in total, and Triggers greatly reduced.",
+            "Show Soul Fire glow while Decimation is up",
+            "The Curse Icon now correctly swaps",
+            "Fix the Pet Summon menu re-opening on its own",
+            "Fix Soul Link & Soul Harvesting showing at incorrect times",
+            "Siphon Life now uses the CDM Manager, and correctly works",
+            "Auras in the Pop-up Icons group, will no longer jump around.",
+            "Soulstone & Infernal will now be heavily faded when their CD is above 3 minutes.",
+            "Bane of Doom now appears in Base Cooldowns",
+            "Sacrifice & Seduction have been added to the Cooldown Bar, when the relevant Pet is active",
+            "Stone expiring Auras have been added (less than 5 minutes, out of combat)",
+            "Show \"Auto ON\" / \"Auto OFF\" on the pet auto-cast warning, so it's clear whether to turn auto-cast on or off",
+            "Performance tweaks.",
+            "Add Pet Not On Brand popup (Demonic Brand): your pet's icon with \"??\" when your target has your Brand but your pet is attacking something else",
+            "When Grouped, CoE will now show on hostile units when it's missing."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/item manager.txt": {
+      "name": "Item Manager",
+      "group": "Forever",
+      "path": "files/Forever/Item Manager.txt",
+      "history": [
+        {
+          "version": "v1.1.4",
+          "date": "2026-11-29",
+          "notes": [
+            "Fix the item previews on the left side of your Character pane. They now always grow to the right; therefore not overlapping your item slot."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/improved tracking helper.txt": {
+      "name": "Improved Tracking Helper",
+      "group": "Forever",
+      "path": "files/Forever/Improved Tracking Helper.txt",
+      "history": [
+        {
+          "version": "v1.0.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Fixed a bug in the code that could cause it not to hide if set to not load (i.e. on other classes)"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/cooldown pulse.txt": {
+      "name": "Cooldown Pulse",
+      "group": "Forever",
+      "path": "files/Forever/Cooldown Pulse.txt",
+      "history": [
+        {
+          "version": "v1.0.2",
+          "date": "2026-11-29",
+          "notes": [
+            "Holy Shock: Added the missing Spell ID 20930",
+            "Fixed an issue that didn't allow 7 digit spell ID's to be entered",
+            "Added Templar's Bulwark: Spell ID 1311015"
           ]
         }
       ]
