@@ -7,6 +7,13 @@
       "path": "files/Forever/Quality of Life.txt",
       "history": [
         {
+          "version": "v1.0.13",
+          "date": "2026-12-04",
+          "notes": [
+            "Added a reminder for the legacy \"Dedicated Study\" cooldown talent. Will remind you to use it when youre not in combat and out of instances, and you know the talent. Additionally makes sure all of your professions are less than 300 first"
+          ]
+        },
+        {
           "version": "v1.0.12",
           "date": "2026-11-26",
           "notes": [
@@ -41,6 +48,13 @@
       "group": "Forever",
       "path": "files/Forever/Threat on Nameplates.txt",
       "history": [
+        {
+          "version": "v1.0.5",
+          "date": "2026-12-04",
+          "notes": [
+            "Fix a rare error"
+          ]
+        },
         {
           "version": "v1.0.4",
           "date": "2026-11-28",
@@ -155,6 +169,15 @@
       "path": "files/Forever/classes/warlock.txt",
       "history": [
         {
+          "version": "v1.1.2",
+          "date": "2026-12-04",
+          "notes": [
+            "The main bar now is sorted properly for all 3 specs, and removed many redundant spell known checks. It will now make much more sense what spells appear when any of the specs.",
+            "The ticks on Hellfire, Rain of Fire, etc, now no longer look hideous (accidentally left them white and thick, woops).",
+            "The Reminders for Healthstone, SS, Pet, are now saturated."
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-11-29",
           "notes": [
@@ -235,6 +258,189 @@
             "Holy Shock: Added the missing Spell ID 20930",
             "Fixed an issue that didn't allow 7 digit spell ID's to be entered",
             "Added Templar's Bulwark: Spell ID 1311015"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/priest.txt": {
+      "name": "Priest",
+      "group": "Forever",
+      "path": "files/Forever/classes/priest.txt",
+      "history": [
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-04",
+          "notes": [
+            "Fix load conditions on some Main Bar, causing overlap",
+            "Removed clickable personal reminders for now; set the normal reminders to appear out of combat - This will fix the BG / restricted environment issue"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Added a Proc Texture for Decimation",
+            "The Proc Textures now have Custom Options; you can toggle them for each Spell.",
+            "Debuff Feedback, such as Range, Insufficient Resources etc, for the Main DoTs on Bars (For Shadow/Base), now work correctly and are properly conditioned.",
+            "Added \"One Bar\" Healer Layout. This is for DISC/HOLY specs only. You require the later talents to activate that. When activated, the bar smartly displays the most relevant 7 icons for each spec. Including Racials & the unique Priest racials; smartly sorted so you see the most valuable for Healers.",
+            "Removed unnecessary stance checks.",
+            "Performance and optimization.",
+            "Added Proc Texture for Holy Purpose.",
+            "Added Mind Flay ticks to the cast bar",
+            "Added Renew, Power Word: Shield, and Prayer of Mending on Target Auras",
+            "Added Weakened Soul on Target",
+            "Priest Shadowform Icon now loads always next to the Player frame; Saturated when not in Form",
+            "Other changes, tweaks, fixes, improvements."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/shaman.txt": {
+      "name": "Shaman",
+      "group": "Forever",
+      "path": "files/Forever/classes/shaman.txt",
+      "history": [
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "The Proc Textures now have Custom Options; you can toggle them for each Spell.",
+            "Debuff Feedback, such as Range, Insufficient Resources etc, for the Main DoTs on Bars (For Shadow/Base), now work correctly and are properly conditioned.",
+            "Added \"One Bar\" Healer Layout. This can be enabled in the Custom Options for healers that prefer this to sit ontop of their Raid Frames.",
+            "Performance and optimization.",
+            "Enhancement Icons %p text sizing sort.",
+            "Elemental no longer has 6 Icons, and instead brings Grounding Totem",
+            "The Totem Missing Reminders that pop up; are now text-only. See screenshot. Remember, you can toggle these in combat totem missing reminders OFF in the Custom Options."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/rogue.txt": {
+      "name": "Rogue",
+      "group": "Forever",
+      "path": "files/Forever/classes/rogue.txt",
+      "history": [
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Slice n Dice Proc Texture is now off by Default",
+            "Debuff Feedback, such as Range, Insufficient Resources etc, for the Main Bar, such as Rupture etc, now properly work.",
+            "Death Mark has been added for deep Subtlety's build",
+            "The Suite now supports the \"Deathmark\" build, which is Assassination with Hemo specced.",
+            "Riposte usable popup added",
+            "Add Felstrike proc",
+            "Fix Poison Reminders showing when you haven't learnt them",
+            "Hide Poison Reminders when you have a Fishing Pole equipped",
+            "Fix the Poison Town Reminder showing 0 when you carry a lower Rank",
+            "Add Flash Powder count on the Vanish Icon (red when it's at 0)",
+            "The Energy Bars strata has been adjusted to not overlay the World Map",
+            "There is now ticks on the energy bar for your main spell (Hemo/Mutilate/SS). The appropriate one loads based on what you know.",
+            "ALL SPEC Bars have been re-arranged and re-configured to make sense.",
+            "Gouge & Kick is now ALWAYS on the Main Bar for all specs."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/autotrashdeleter.txt": {
+      "name": "AutoTrashDeleter",
+      "group": "Forever",
+      "path": "files/Forever/AutoTrashDeleter.txt",
+      "history": [
+        {
+          "version": "v1.0.3",
+          "date": "2026-12-04",
+          "notes": [
+            "Default Placement update to match new EUI Settings"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/gear checker.txt": {
+      "name": "Gear Checker",
+      "group": "Forever",
+      "path": "files/Forever/Gear Checker.txt",
+      "history": [
+        {
+          "version": "v1.0.3",
+          "date": "2026-12-04",
+          "notes": [
+            "Add support for several Forever enchants not checked for"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/scrolling combat text.txt": {
+      "name": "Scrolling Combat Text",
+      "group": "Forever",
+      "path": "files/Forever/Scrolling Combat Text.txt",
+      "history": [
+        {
+          "version": "v2.0.8",
+          "date": "2026-12-04",
+          "notes": [
+            "Much better at telling your hits apart from other players hits on the same target",
+            "Buffs and procs no longer show up as damage",
+            "Misses, resists and immunes only show when they are yours",
+            "Damage-over-time ticks now show with their spell's icon",
+            "Pet hits are shown as your pet's",
+            "Sets up the Combat Log by itself: reload once after updating"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/character stats.txt": {
+      "name": "Character Stats",
+      "group": "Forever",
+      "path": "files/Forever/Character Stats.txt",
+      "history": [
+        {
+          "version": "v1.0.4",
+          "date": "2026-12-04",
+          "notes": [
+            "Slightly optimized",
+            "Formula adjustments for certain values for accuracy"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/debuff tracker.txt": {
+      "name": "Debuff Tracker",
+      "group": "Forever",
+      "path": "files/Forever/Debuff Tracker.txt",
+      "history": [
+        {
+          "version": "v1.0.4",
+          "date": "2026-12-04",
+          "notes": [
+            "Custom options allow you to enable/disable debuffs as you wish now.",
+            "Optimized",
+            "Preview fixed",
+            "Remove trailing space in name"
           ]
         }
       ]
