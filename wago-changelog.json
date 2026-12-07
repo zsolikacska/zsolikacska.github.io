@@ -35,6 +35,14 @@
       "path": "files/Forever/Clickable Consumes.txt",
       "history": [
         {
+          "version": "v1.1.1",
+          "date": "2026-12-07",
+          "notes": [
+            "Add a Misc category",
+            "Includes Jujus, and some other misc items."
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-11-28",
           "notes": [
@@ -69,6 +77,13 @@
       "group": "Forever",
       "path": "files/Forever/classes/hunter.txt",
       "history": [
+        {
+          "version": "v1.1.5",
+          "date": "2026-12-07",
+          "notes": [
+            "Add conditioning to Volley (desaturated when not usable and on CD)"
+          ]
+        },
         {
           "version": "v1.1.3",
           "date": "2026-11-28",
@@ -337,6 +352,21 @@
       "path": "files/Forever/classes/rogue.txt",
       "history": [
         {
+          "version": "v1.1.2",
+          "date": "2026-12-07",
+          "notes": [
+            "Fixed Riposte conditioning for levelling spec"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-07",
+          "notes": [
+            "Fix Kick loading on the Subtlety Bar",
+            "Added Ghostly Strike buff proc"
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-12-04",
           "notes": [
@@ -441,6 +471,66 @@
             "Optimized",
             "Preview fixed",
             "Remove trailing space in name"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/consume reminders.txt": {
+      "name": "Consume Reminders",
+      "group": "Forever",
+      "path": "files/Forever/Consume Reminders.txt",
+      "history": [
+        {
+          "version": "v1.0.10",
+          "date": "2026-12-07",
+          "notes": [
+            "Update to fire for Juju/misc items"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/consume cds.txt": {
+      "name": "Consume CDs",
+      "group": "Forever",
+      "path": "files/Forever/Consume CDs.txt",
+      "history": [
+        {
+          "version": "v1.0.5",
+          "date": "2026-12-07",
+          "notes": [
+            "Lighter on bags, minor optimization"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/warrior.txt": {
+      "name": "Warrior",
+      "group": "Forever",
+      "path": "files/Forever/classes/warrior.txt",
+      "history": [
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-07",
+          "notes": [
+            "The nameplate overpower Aura is now accurate all the time and doesn't require you to be in battle stance"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-07",
+          "notes": [
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Add Reckless Swings to the Aura throughout",
+            "Show Sunder / Expose on any attackable target, greyed when Missing",
+            "Show Shout Missing OOC, and fix the issue of it not updating properly in restricted environments",
+            "Add Overpower on Nameplate Aura (note, this is reliable most of the time, but can in rare situations pickup others dodges. Feedback wanted)"
           ]
         }
       ]
