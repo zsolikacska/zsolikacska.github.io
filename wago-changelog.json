@@ -239,6 +239,14 @@
       "path": "files/Forever/Item Manager.txt",
       "history": [
         {
+          "version": "v1.1.5",
+          "date": "2026-12-09",
+          "notes": [
+            "Add several auto queue options",
+            "Show CDs of Trinkets not equipped"
+          ]
+        },
+        {
           "version": "v1.1.4",
           "date": "2026-11-29",
           "notes": [
@@ -430,6 +438,13 @@
       "path": "files/Forever/Scrolling Combat Text.txt",
       "history": [
         {
+          "version": "v2.0.9",
+          "date": "2026-12-09",
+          "notes": [
+            "Yet another iteration of performance/fixes"
+          ]
+        },
+        {
           "version": "v2.0.8",
           "date": "2026-12-04",
           "notes": [
@@ -481,6 +496,13 @@
       "path": "files/Forever/Consume Reminders.txt",
       "history": [
         {
+          "version": "v1.0.11",
+          "date": "2026-12-09",
+          "notes": [
+            "Add missing reminders for the newly added clickable consumes"
+          ]
+        },
+        {
           "version": "v1.0.10",
           "date": "2026-12-07",
           "notes": [
@@ -531,6 +553,94 @@
             "Show Sunder / Expose on any attackable target, greyed when Missing",
             "Show Shout Missing OOC, and fix the issue of it not updating properly in restricted environments",
             "Add Overpower on Nameplate Aura (note, this is reliable most of the time, but can in rare situations pickup others dodges. Feedback wanted)"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/cpa.txt": {
+      "name": "CPA",
+      "group": "Forever",
+      "path": "files/Forever/classes/CPA.txt",
+      "history": [
+        {
+          "version": "v1.0.17",
+          "date": "2026-12-09",
+          "notes": [
+            "Update the anchors Aura, to allow FojjiCore 4.0.95+ to edit at mass (see image)",
+            "Find the option under \"Aura Scale\" in FojjiCore. Click \"Edit class positions\""
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/numen - essentials.txt": {
+      "name": "Numen   Essentials",
+      "group": "Forever",
+      "path": "files/Forever/Numen - Essentials.txt",
+      "history": [
+        {
+          "version": "v1.0.2",
+          "date": "2026-12-09",
+          "notes": [
+            "Added Spell Tracker on friendly targets",
+            "NOTE: This requires ForeverAuras 1.4.5+ (now up on CurseForge)"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/target name on nameplate.txt": {
+      "name": "Target Name On Nameplate",
+      "group": "Forever",
+      "path": "files/Forever/Target Name on Nameplate.txt",
+      "history": [
+        {
+          "version": "v1.0.8",
+          "date": "2026-12-09",
+          "notes": [
+            "Optimize aura slightly for large nameplate pulls"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/api role.txt": {
+      "name": "API Role",
+      "group": "Forever",
+      "path": "files/Forever/API Role.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-09",
+          "notes": [
+            "Automatically sets your role based on your spec for Raids.",
+            "Custom override is possible in the Custom Options"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/rpa.txt": {
+      "name": "RPA",
+      "group": "Forever",
+      "path": "files/Forever/RPA.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-09",
+          "notes": [
+            "Move the sub-groups where you want things positioned for Fojji Raid Packs."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/hyjal.txt": {
+      "name": "Hyjal",
+      "group": "Forever",
+      "path": "files/Forever/hyjal.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-09",
+          "notes": [
+            "For the initial release, the only thing tracked will be debuffs, separated by importance in Large / Icons. Tanks / Co-Tank Debuffs should also appear.",
+            "Please note that Blizzard is choosing NOT to release the Encounter timeline API; this means that no timers are possible until workarounds are made after seeing the raid and the encounters."
           ]
         }
       ]
