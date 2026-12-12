@@ -150,6 +150,21 @@
       "path": "files/Forever/classes/paladin.txt",
       "history": [
         {
+          "version": "v1.1.2",
+          "date": "2026-12-12",
+          "notes": [
+            "Fixed Oath of Reminder glitching on Display now"
+          ]
+        },
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Righteous Fury in raids will load outside of Combat now, removed clickable.",
+            "Added Oath of Light Reminder for Holy Paladins inside instanced content"
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-11-29",
           "notes": [
@@ -290,6 +305,13 @@
       "group": "Forever",
       "path": "files/Forever/classes/priest.txt",
       "history": [
+        {
+          "version": "v1.1.2",
+          "date": "2026-12-12",
+          "notes": [
+            "Fix load conditions as disc/holy"
+          ]
+        },
         {
           "version": "v1.1.1",
           "date": "2026-12-04",
@@ -622,6 +644,16 @@
       "path": "files/Forever/RPA.txt",
       "history": [
         {
+          "version": "v1.0.1",
+          "date": "2026-12-12",
+          "notes": [
+            "This update removes Tank Icons, due to Blizzard not bothering to label abilities as Tank.",
+            "Co-Tank Icons and Icons sizes are now increased in size slightly; and the layout/limits improved.",
+            "Also this fixes a small preview issue integration with FojjiCore",
+            "THIS WILL RESET YOUR ANCHOR POSITIONS, YOULL NEED TO DO THEM AGAIN"
+          ]
+        },
+        {
           "version": "v1.0.0",
           "date": "2026-12-09",
           "notes": [
@@ -636,11 +668,108 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.0.5",
+          "date": "2026-12-12",
+          "notes": [
+            "Added some PreWarnings",
+            "Added more timers, for longer",
+            "Added some alerts",
+            "Added boss cast bar"
+          ]
+        },
+        {
+          "version": "v1.0.4",
+          "date": "2026-12-12",
+          "notes": [
+            "Audio & TTS Alerts for Debuffs / GTFO mechanics are now in, and will be default set in FojjiCore from the Raid pack update. You can go in and customize as you like; but out of the box it will cover the main mechanics for all fights in Hyjal now"
+          ]
+        },
+        {
+          "version": "v1.0.3",
+          "date": "2026-12-12",
+          "notes": [
+            "More accurate timers using further logic from analysis"
+          ]
+        },
+        {
+          "version": "v1.0.2",
+          "date": "2026-12-12",
+          "notes": [
+            "Added more accurate timers / info"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Add Timers for Bosses, note that not all are present; and they are based off little logs for now."
+          ]
+        },
+        {
           "version": "v1.0.0",
           "date": "2026-12-09",
           "notes": [
             "For the initial release, the only thing tracked will be debuffs, separated by importance in Large / Icons. Tanks / Co-Tank Debuffs should also appear.",
             "Please note that Blizzard is choosing NOT to release the Encounter timeline API; this means that no timers are possible until workarounds are made after seeing the raid and the encounters."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/barrowdeeps.txt": {
+      "name": "Barrowdeeps",
+      "group": "Forever",
+      "path": "files/Forever/barrowdeeps.txt",
+      "history": [
+        {
+          "version": "v1.0.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Added some PreWarnings",
+            "Added more timers, for longer",
+            "Added some alerts",
+            "Added boss cast bar"
+          ]
+        },
+        {
+          "version": "v1.0.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Debuffs added for Aura Sounds in FojjiCore for Barrow Deeps."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/classes/druid.txt": {
+      "name": "Druid",
+      "group": "Forever",
+      "path": "files/Forever/classes/druid.txt",
+      "history": [
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-12",
+          "notes": [
+            "Fix Lacerate Debuff showing on bar for Bears"
+          ]
+        },
+        {
+          "version": "v1.1.0",
+          "date": "2026-12-12",
+          "notes": [
+            "All buffs have now been separated, by type. Additionally, defensive oriented buffs now appear in defensives, and only offensive/class appear above the Main UI HUD.",
+            "Added all Enchant Procs",
+            "Added all Item Procs currently known to Forever, including Set Bonuses",
+            "Added all Trinket Procs/Use",
+            "Added all Consumables",
+            "Defensive Externals has been increased and now adds missing Spells",
+            "The CDM Helper & EUI Helper now loads even when on Flight Paths; to prevent double Resource Bar appearing when using EUI and reloading on a Flight Path",
+            "HoTs are now tracked, and are it's own Aura. If you prefer not to see HoTs/misc Heal effects on you, then you can set the aura to Load: Never (search HoTs).",
+            "Removed all Berserk Auras",
+            "Added Restoration ONE BAR layout to the Custom Options. Choosing this gives you the \"one bar\" style you can park just above Raid Frames for Resto Druids.",
+            "Removed lots of unnecessary form checks",
+            "Fixed conditioning on all DoTs on the Bars",
+            "Re-arranged and re-organised bars, and added missing cooldown and base cooldown tracking",
+            "Fixed duplication Debuffs appearing at times",
+            "Huge optimizations and improvements."
           ]
         }
       ]
