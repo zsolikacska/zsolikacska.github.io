@@ -682,6 +682,28 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.1.8",
+          "date": "2026-12-13",
+          "notes": [
+            "Disable Anara specific Debuff temporarily",
+            "Possible fix for Blizzard being idiots and flagging Ancient of Decay Debuffs as Player Cast; this means you will see weakend soul / death wish etc, but you should see Mycosis, too."
+          ]
+        },
+        {
+          "version": "v1.1.7",
+          "date": "2026-12-13",
+          "notes": [
+            "Attempt to address some missing debuffs"
+          ]
+        },
+        {
+          "version": "v1.1.5",
+          "date": "2026-12-13",
+          "notes": [
+            "TEMPORARILY disable new specific debuff logic due to issue"
+          ]
+        },
+        {
           "version": "v1.1.4",
           "date": "2026-12-13",
           "notes": [
