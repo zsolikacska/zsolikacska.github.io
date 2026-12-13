@@ -682,6 +682,38 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.1.4",
+          "date": "2026-12-13",
+          "notes": [
+            "New name lists show which players have Heaven's Wrath on Bandalar and Soul Rip on Kathris.",
+            "New list shows trash casts from enemy nameplates, with the cast's target.",
+            "New \"Move Out\" icon when you have Lunar Mark or Umbral Mark on Anara.",
+            "Council of Thorns: Hurricane now has a cast bar and voice alert, and \"Hurricane Soon\" plays before every Hurricane. NOTE: NOT always exactly accurate.",
+            "New pre-warning style with no countdown, for abilities where the exact timing varies. Hurricane uses it.",
+            "Boss timers now keep repeating for the whole fight instead of stopping after a few minutes.",
+            "Tracker Stillwind: Freezing Arrow timers moved to the correct phase, and the second Pierce Armor added.",
+            "Council of Thorns: Mass Insect Swarm timer now keeps repeating.",
+            "Ancient of Decay: Putrefaction timers keep going if a cast is missed."
+          ]
+        },
+        {
+          "version": "v1.1.3",
+          "date": "2026-12-13",
+          "notes": [
+            "Boss timers and alerts now work when you don't have the boss targeted. The boss just needs to be your target, your focus, or have its nameplate on screen.",
+            "Bandalar: Wild Slash now has a timer, and an alert when the cast can be caught in time.",
+            "Bandalar: new personal warning icon for Heaven's Wrath, telling you to move out.",
+            "Time-Lost Battalion: new personal warning icon for Chaos Brand.",
+            "Kathris: new \"Spawning Spirit\" countdown icon when Soul Rip lands on you.",
+            "Anara: new circle and large icon for Lunar Fire and Umbral Fire.",
+            "Debuff sounds fixed. Spoken warnings on debuffs were silent in fights and now play.",
+            "Heaven's Wrath and Soul Rip now use an Air Horn by default.",
+            "Debuff sound settings for 12 debuffs are reset to the new defaults when you update. Your other settings are kept.",
+            "Alerts no longer appear after a cast has already finished.",
+            "Removed the boss cast bar."
+          ]
+        },
+        {
           "version": "v1.1.2",
           "date": "2026-12-13",
           "notes": [
@@ -822,6 +854,20 @@
             "Re-arranged and re-organised bars, and added missing cooldown and base cooldown tracking",
             "Fixed duplication Debuffs appearing at times",
             "Huge optimizations and improvements."
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/onyxia.txt": {
+      "name": "Onyxia",
+      "group": "Forever",
+      "path": "files/Forever/onyxia.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-13",
+          "notes": [
+            "Just basic pack with timers for now"
           ]
         }
       ]
