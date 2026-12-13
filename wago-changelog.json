@@ -254,6 +254,13 @@
       "path": "files/Forever/Item Manager.txt",
       "history": [
         {
+          "version": "v1.1.6",
+          "date": "2026-12-13",
+          "notes": [
+            "Browsing while at the bank now shows items from the Bank on the Character Pane popout"
+          ]
+        },
+        {
           "version": "v1.1.5",
           "date": "2026-12-09",
           "notes": [
@@ -644,6 +651,13 @@
       "path": "files/Forever/RPA.txt",
       "history": [
         {
+          "version": "v1.0.4",
+          "date": "2026-12-13",
+          "notes": [
+            "Add the ability for the user to make color bar changes in FojjiCore"
+          ]
+        },
+        {
           "version": "v1.0.1",
           "date": "2026-12-12",
           "notes": [
@@ -667,6 +681,31 @@
       "group": "Forever",
       "path": "files/Forever/hyjal.txt",
       "history": [
+        {
+          "version": "v1.1.2",
+          "date": "2026-12-13",
+          "notes": [
+            "Debuff icons now show a tooltip on mouseover (needs ForeverAuras 1.4.62 or newer)",
+            "Bandalar: added a Wild Slash timer",
+            "Ancient of Decay: Putrefaction now has a pre-warning and shows as a circle only. Mycosis timer added, repeating after every Putrefaction",
+            "Time-Lost Battalion: added timers for Adds, Fel Kindling and Metamorphosis",
+            "Sylvestris: added timers for Ricochet and Charged Shot",
+            "Old Gloomlurker: added a Gruesome Wail timer",
+            "Kathris: added a Haunt timer and a pink Souls Spawn bar. Soul Rip is now a \"Debuffs Incoming\" circle when Soul Tether is cast",
+            "Anara: added a pre-warning and cast circle for Starfall",
+            "Elder Minderel: added timers for Small Adds and the Big Add",
+            "Tracker Stillwind: added timers for Serrated Barb and Freezing Arrow, a Berserk timer, and a pre-warning for Fiery Armaments",
+            "Council of Thorns: added timers for Starsurge, Force of Nature, Tiger's Fury and Rip. Starsurge, Force of Nature and Tranquility now repeat all fight",
+            "Nythus: Breath of Decay, Emerald Lightning and Unstable Dream are now picked up when cast, with timers that repeat all fight",
+            "Nythus: Crushing Brambles now has a timer, pre-warning and \"Roots\" alert for every wave",
+            "The Wild King: added Savage Slam with a \"Dodge Slam\" alert and TTS. Added a cast bar for Wild Form",
+            "Added an Opacity setting for every display (needs FojjiCore 4.1.11 or newer)",
+            "Demo now works on every boss and follows the real fight order",
+            "Preview now plays straight away on abilities without a timer",
+            "New default texts, colours, sounds and TTS across the raid, including debuff sounds",
+            "The generic Boss Cast bar no longer shows on bosses that have their own cast alerts"
+          ]
+        },
         {
           "version": "v1.0.5",
           "date": "2026-12-12",
@@ -720,6 +759,19 @@
       "group": "Forever",
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
+        {
+          "version": "v1.0.2",
+          "date": "2026-12-13",
+          "notes": [
+            "Well of Sorrow: added a Merciless Flood timer",
+            "Amethrax: added a Crystal Breaker timer",
+            "Chillhowl: the Frigid Squall text now stays for the whole cast",
+            "Debuff icons now show a tooltip on mouseover (needs ForeverAuras 1.4.62 or newer)",
+            "Added an Opacity setting for every display (needs FojjiCore 4.1.11 or newer)",
+            "Demo now works on every boss and follows the real fight order",
+            "Preview now plays straight away on abilities without a timer"
+          ]
+        },
         {
           "version": "v1.0.1",
           "date": "2026-12-12",
