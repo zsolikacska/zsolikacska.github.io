@@ -682,6 +682,25 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.2.0",
+          "date": "2026-12-14",
+          "notes": [
+            "New \"who it's on\" text for boss casts aimed at a player, for example \"Shrouding Bolt » Name\" -",
+            "fires for:",
+            "Lunar Fire, Umbral Fire, Shrouding Bolt, Charged Shot, Ricochet and Starsurge",
+            "Sylvestris: Charged Shot and Ricochet timers now keep going for the whole fight",
+            "Gharalis: Rotting Spit timer now repeats, and Boiling Scream gets a cast bar",
+            "Anara: Starfall is now picked up from the cast itself, so it should no longer fire on a Mark",
+            "Kathris: Soul Tether should no longer fire on Haunt, and never in the first 25 seconds",
+            "Kathris: Soul Rip warning window shortened to 6 seconds",
+            "New debuff row for trash",
+            "Ancient of Decay has its own debuff row that also shows Mycosis and the other debuffs the boss puts on you",
+            "Boss debuff rows no longer show debuffs cast by players",
+            "Anara: large icon for Lunar Fire and Umbral Fire",
+            "The specific Debuffs are re-enabled, and now properly filter player casted debuffs to prevent misfires"
+          ]
+        },
+        {
           "version": "v1.1.8",
           "date": "2026-12-13",
           "notes": [
@@ -813,6 +832,26 @@
       "group": "Forever",
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
+        {
+          "version": "v1.0.4",
+          "date": "2026-12-14",
+          "notes": [
+            "Rebuilt on the same engine as the Hyjal pack",
+            "Timers now repeat for the whole fight on every boss",
+            "Boss casts are now picked up from nameplates and focus, not only your target",
+            "New \"who it's on\" text, for example \"Chain Lightning » Name\", with the name in class colour",
+            "fires for:",
+            "Rime Slam, Snowlder Toss, Chain Lightning, Dreadful Pierce, Fixate and Coiled Gallows",
+            "Chillhowl: \"DODGE SNOWBALL\" warning that only shows for the player the boss is aiming at",
+            "Khalith: new Fixate and Coiled Gallows abilities",
+            "Khalith: Dreadful Pierce timer now follows the boss's casts",
+            "Elder Tangleclaw: Chain Lightning and Summon Totem timers now follow the boss",
+            "Amethrax: three Crystal Breakers per cycle instead of one",
+            "Well of Sorrow: Merciless Flood timer now follows the actual Floods",
+            "New \"Text, no countdown\" look for pre-warnings",
+            "Removed the Boss Cast bar"
+          ]
+        },
         {
           "version": "v1.0.2",
           "date": "2026-12-13",
