@@ -622,6 +622,14 @@
       "path": "files/Forever/Target Name on Nameplate.txt",
       "history": [
         {
+          "version": "v1.0.9",
+          "date": "2026-12-15",
+          "notes": [
+            "Removed pcall function safety net",
+            "Friendly target is not supported inside instances; load condition set to match"
+          ]
+        },
+        {
           "version": "v1.0.8",
           "date": "2026-12-09",
           "notes": [
@@ -681,6 +689,58 @@
       "group": "Forever",
       "path": "files/Forever/hyjal.txt",
       "history": [
+        {
+          "version": "v1.2.2",
+          "date": "2026-12-15",
+          "notes": [
+            "Anara Chillwind: new list on the left showing who has Lunar Fire or Umbral Fire",
+            "Ancient of Decay: new on-character \"MOVE OUT\" icon for Mycosis, and a list on the left showing who has it",
+            "Tracker Stillwind: the \"Wind Pull\" bar now drains down to the pull, then fills during it",
+            "Tracker Stillwind: Howling Wind now says \"Wind Pull Soon\" before the cast and \"Wind Pull\" when he casts it; and that sounded strange (whine-ds)",
+            "Elder Minderel: the Cyclone bar now shows in its green colour",
+            "Nythus the Dreambound: tanks get a \"Breath\" prewarning that stays as \"Breath Soon\" until the breath is cast",
+            "Special Alerts bars can now drain as well as fill, and take their own colour",
+            "Restyled the on-character icons for Heaven's Wrath, Chaos Brand, Soul Rip and Lunar Mark"
+          ]
+        },
+        {
+          "version": "v1.2.1",
+          "date": "2026-12-15",
+          "notes": [
+            "Anara Chillwind",
+            "Timers rebuilt. She was changed and now opens with Lunar Fire, then Lunar Mark, then Starfall. All timers follow the new order",
+            "The \"Lunar Fire » Name\" and \"Umbral Fire » Name\" lines work again",
+            "Lunar Cascade: new \"Raid Damage\" bar for the channel, with a \"TP Middle + Raid Damage\" prewarning and voice",
+            "Starfall: \"Starfall Soon\" prewarning with voice, and \"Move\" is spoken when the circle appears",
+            "Singularity: new \"Singularity, Stay out of Middle!\" prewarning with voice",
+            "Tracker Stillwind",
+            "Howling Wind: 5 second prewarning with \"Winds Soon\", a \"Winds\" cast bar, then a \"Wind Pull\" bar counting down to the pull",
+            "Multi-Shot: prewarning, plus text and voice when it is cast",
+            "Serrated Barb: text, with \"Debuffs\" spoken",
+            "Freezing Arrow: text, with \"Traps\" spoken",
+            "Pierce Armor: prewarning is now 5 seconds, shown to tanks, healers and the raid leader",
+            "Elder Minderel",
+            "Lunar Rage: text and voice when he starts casting it",
+            "Cyclone: cast bar and voice",
+            "Druids of the Talon: text and voice",
+            "Bear: prewarning, then \"Bear Spawned\" text and voice",
+            "Small Adds: text",
+            "Kathris the Haunted",
+            "New Shrouding Bolt timer showing the earliest the next one can come",
+            "New Haunt timer after Soul Tether",
+            "Nythus the Dreambound",
+            "Dreamless Waking: new 10 second \"Boss Vuln (+100%)\" bar with a prewarning",
+            "Roots: prewarning is now 5 seconds with \"Roots Soon\"",
+            "The haste buff now says \"Haste\"",
+            "Other",
+            "Bandalar: Entangling Roots prewarning is now 5 seconds with \"Roots Soon\"",
+            "Council of Thorns: the Hurricane cast bar moved to Special Alerts",
+            "Prewarnings for casts the pack can detect now fade and read \"Soon\" at zero, and stay until the cast happens",
+            "Some of your saved settings for the abilities above are reset to the new defaults.",
+            "Known Issues",
+            "Soul Rip can misfire after getting the Debuff one time on the follow up waves; this is a ForeverAuras Addon issue and will be resolved soon."
+          ]
+        },
         {
           "version": "v1.2.0",
           "date": "2026-12-14",
@@ -924,6 +984,18 @@
       "group": "Forever",
       "path": "files/Forever/onyxia.txt",
       "history": [
+        {
+          "version": "v1.0.2",
+          "date": "2026-12-15",
+          "notes": [
+            "Fixed Phase 3 being called while Onyxia was still in the air",
+            "Fixed Fear and Flame Breath timers starting during the air phase",
+            "Removed the Phase 3 Fear and Flame Breath timers, they still show when she casts them",
+            "Added a Fireball alert that shows who it is on",
+            "Fireball and landing are now picked up even if you are not targeting Onyxia",
+            "Deep Breath is now a red bar saying DEEP BREATH NOW, with an airhorn"
+          ]
+        },
         {
           "version": "v1.0.0",
           "date": "2026-12-13",
