@@ -361,6 +361,14 @@
       "path": "files/Forever/classes/shaman.txt",
       "history": [
         {
+          "version": "v1.1.1",
+          "date": "2026-12-16",
+          "notes": [
+            "Earth Shock is now fixed on the main bar for Enhance. It now shows the last-cast Shock as the Icon; and the CD will correctly show.",
+            "The Debuffs Group is now a Modern Aura Group to support the Riptide display"
+          ]
+        },
+        {
           "version": "v1.1.0",
           "date": "2026-12-04",
           "notes": [
@@ -690,6 +698,34 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.2.4",
+          "date": "2026-12-16",
+          "notes": [
+            "Bandalar: adjusted the Wild Slash timers",
+            "Bandalar: Wild Slash is now picked up even if you are not targeting the boss, as long as someone in the raid is",
+            "Old Gloomlurker: Beseech the Mists is now picked up from the actual cast, with a cast bar, and its timer corrects itself",
+            "Old Gloomlurker: adjusted the Gruesome Wail timer",
+            "Ancient of Decay: minor timer adjustments",
+            "Nythus: Bundle experimental lightning prediction; If it's not accurate, it won't show"
+          ]
+        },
+        {
+          "version": "v1.2.3",
+          "date": "2026-12-16",
+          "notes": [
+            "Fixed alerts and timers going wrong when you targeted a boss in the middle of a cast",
+            "Fixed alerts being lost if you dropped your target in the middle of a cast",
+            "Council: Hurricane is now picked up from the actual cast and its timer corrects itself",
+            "Council: Tranquility now shows a cast bar so you can see the interrupt window, and its timer follows the actual cast",
+            "Council: fixed Starsurge being missed when it was cast at the same time as Hurricane",
+            "Council: fixed Hurricane sometimes being called as Starsurge",
+            "Council: casts are now picked up even if you are not targeting that boss, as long as someone in the raid is",
+            "Council: Force of Nature is now detected from the treants spawning in",
+            "Council: Cat and Bear form timers now follow the boss actually changing form",
+            "Sylvestris and Stormwraith: Charged Shot is picked up slightly earlier"
+          ]
+        },
+        {
           "version": "v1.2.2",
           "date": "2026-12-15",
           "notes": [
@@ -711,7 +747,7 @@
             "The \"Lunar Fire » Name\" and \"Umbral Fire » Name\" lines work again",
             "Lunar Cascade: new \"Raid Damage\" bar for the channel, with a \"TP Middle + Raid Damage\" prewarning and voice",
             "Starfall: \"Starfall Soon\" prewarning with voice, and \"Move\" is spoken when the circle appears",
-            "Singularity: new \"Singularity, Stay out of Middle!\" prewarning with voice",           
+            "Singularity: new \"Singularity, Stay out of Middle!\" prewarning with voice",
             "Tracker Stillwind: Howling Wind: 5 second prewarning with \"Winds Soon\", a \"Winds\" cast bar, then a \"Wind Pull\" bar counting down to the pull",
             "Multi-Shot: prewarning, plus text and voice when it is cast",
             "Serrated Barb: text, with \"Debuffs\" spoken",
@@ -886,6 +922,28 @@
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
         {
+          "version": "v1.0.6",
+          "date": "2026-12-16",
+          "notes": [
+            "Added Ravus and Darlissa Auras & Timers",
+            "Added Del'lynar Songwood Auras & Timers",
+            "Added Sonya Darkhallow Auras & Timers"
+          ]
+        },
+        {
+          "version": "v1.0.5",
+          "date": "2026-12-16",
+          "notes": [
+            "Well of Sorrow: Power Overwhelming now shows in your debuffs",
+            "Khalith: debuffs from Broodweaver Arrax now show in your debuffs",
+            "Khalith: added a Fixate prewarning",
+            "Khalith: Fixate is now called out when it is cast, with a 20 second Fixate bar",
+            "Khalith: Fixate on you now plays an airhorn",
+            "Chillhowl: added a spoken Frigid Squall prewarning, now 5 seconds before",
+            "Chillhowl: standing in Snowdrift now plays the alarm beep"
+          ]
+        },
+        {
           "version": "v1.0.4",
           "date": "2026-12-14",
           "notes": [
@@ -977,6 +1035,16 @@
       "group": "Forever",
       "path": "files/Forever/onyxia.txt",
       "history": [
+        {
+          "version": "v1.0.3",
+          "date": "2026-12-16",
+          "notes": [
+            "Phase 3 is now called as soon as Onyxia starts her landing roar, with a Fear cast bar",
+            "The air phase is now also picked up from her Deep Breath emote",
+            "Fixed Flame Breath being missed if you dropped your target in the middle of the cast",
+            "Fixed a Deep Breath seen through a raid member's target being able to call Phase 3 early"
+          ]
+        },
         {
           "version": "v1.0.2",
           "date": "2026-12-15",
