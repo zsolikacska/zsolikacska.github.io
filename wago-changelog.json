@@ -698,6 +698,24 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.2.7",
+          "date": "2026-12-17",
+          "notes": [
+            "Nythus: Roots timer is now more accurate and adjusts on delays"
+          ]
+        },
+        {
+          "version": "v1.2.6",
+          "date": "2026-12-17",
+          "notes": [
+            "The Wild King: the Savage Slam alert has been reworked. It now follows his transformations instead of a fixed schedule, and only calls a slam while he is transformed",
+            "The Wild King: Wild Form is now called from the cast itself",
+            "Kathris: Soul Tether is recognised earlier in the cast and is no longer mistaken for Haunt",
+            "Gharalis, Kathris and Ala'ro: alerts now also work when you are not targeting the boss yourself",
+            "Temporarily disable Soul Rip Debuff Alerts; I will test privately and post when all edge cases are covered"
+          ]
+        },
+        {
           "version": "v1.2.4",
           "date": "2026-12-16",
           "notes": [
@@ -922,6 +940,16 @@
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
         {
+          "version": "v1.0.7",
+          "date": "2026-12-17",
+          "notes": [
+            "Umbrinoth: Add Timers & Auras",
+            "Sonya Darkhallow: timers after the intermission now run from Enveloping Shadows",
+            "Del'lynar Songwood: updated timers, plus an Inexorable Advance timer after the first Arcane Orb",
+            "Ravus and Darlissa: updated timers"
+          ]
+        },
+        {
           "version": "v1.0.6",
           "date": "2026-12-16",
           "notes": [
@@ -1036,6 +1064,16 @@
       "path": "files/Forever/onyxia.txt",
       "history": [
         {
+          "version": "v1.0.4",
+          "date": "2026-12-17",
+          "notes": [
+            "Phase 2 is now called the moment Onyxia casts her first Fireball",
+            "The Fireball target is shown as soon as the cast starts",
+            "Lair Guards that survive into Phase 3 still give Ignite Weapon and Blast Nova alerts",
+            "Ignite Weapon and Blast Nova are told apart more reliably"
+          ]
+        },
+        {
           "version": "v1.0.3",
           "date": "2026-12-16",
           "notes": [
@@ -1062,6 +1100,21 @@
           "date": "2026-12-13",
           "notes": [
             "Just basic pack with timers for now"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/biome tracker.txt": {
+      "name": "Biome Tracker",
+      "group": "Forever",
+      "path": "files/Forever/Biome Tracker.txt",
+      "history": [
+        {
+          "version": "v1.1.3",
+          "date": "2026-12-17",
+          "notes": [
+            "Updated to work in Raids",
+            "Added lots more Zones"
           ]
         }
       ]
