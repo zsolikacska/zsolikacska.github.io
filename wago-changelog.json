@@ -35,6 +35,13 @@
       "path": "files/Forever/Clickable Consumes.txt",
       "history": [
         {
+          "version": "v1.1.2",
+          "date": "2026-12-19",
+          "notes": [
+            "Fix a LUA error"
+          ]
+        },
+        {
           "version": "v1.1.1",
           "date": "2026-12-07",
           "notes": [
@@ -615,6 +622,20 @@
       "path": "files/Forever/Numen - Essentials.txt",
       "history": [
         {
+          "version": "v1.0.3",
+          "date": "2026-12-19",
+          "notes": [
+            "Spell Tracker:",
+            "Removed Aspect Tracking",
+            "Removed casterName from some Icons where it made no sense",
+            "Numen - Bars",
+            "Added Resurrection Bars in Groups",
+            "Added Summon Bars",
+            "Raid Frame Auras",
+            "Ankh on RF now stays on the RF until the Shaman uses it; then it clears; only works for Shamans who run this version onwards."
+          ]
+        },
+        {
           "version": "v1.0.2",
           "date": "2026-12-09",
           "notes": [
@@ -697,6 +718,34 @@
       "group": "Forever",
       "path": "files/Forever/hyjal.txt",
       "history": [
+        {
+          "version": "v1.3.0",
+          "date": "2026-12-19",
+          "notes": [
+            "Anara: raid damage bar now runs to the last hit, tick accuracy adjusted",
+            "Kathris: Haunt bar has a tick for every hit",
+            "Ticks sit behind the text and are thinner"
+          ]
+        },
+        {
+          "version": "v1.2.8",
+          "date": "2026-12-19",
+          "notes": [
+            "Bandalar: roots no longer show up as Heaven's Wrath",
+            "Bandalar: tanks and raid leaders get a \"Frontal\" warning before Wild Slash, with a \"Frontal Soon\" voice call",
+            "Old Gloomlurker: warning before Beseech the Mists, and a \"Spawning Add\" voice call on the cast",
+            "Old Gloomlurker: tanks, healers, raid leaders and assists get \"TANK KNOCK SOON\" before Mournful Blow",
+            "Gharalis: Rotting Spit is now a \"Spit Pools\" text with a voice call instead of a bar",
+            "Gharalis: Reeking Miasma timer retimed, with a \"Reeking Miasma Debuffs\" text",
+            "Gharalis: timers clear when he goes down, \"Kathris Active\" shows when she joins, and a \"Gharalis Revived\" bar counts down to his return with new timers after it",
+            "Kathris: Soul Tether detection reworked so the later tethers are picked up as well",
+            "Kathris: Haunt bar shows its ticks, and Shrouding Bolt stays on \"Ready\" until it is cast",
+            "Kathris: Soul Vigor timer removed",
+            "Kathris: Soul Rip icon and list adjusted to the debuff's real length",
+            "Council: Hurricane and Force of Nature timers updated for the nerfs",
+            "Nythus: the roots timer now follows the brambles as they appear, and its warning stays up until they do"
+          ]
+        },
         {
           "version": "v1.2.7",
           "date": "2026-12-17",
@@ -940,6 +989,38 @@
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
         {
+          "version": "v1.0.9",
+          "date": "2026-12-19",
+          "notes": [
+            "Umbrinoth: \"MARK DEBUFFS SOON\" prewarn + \"Debuffs Soon\" TTS, 3s before",
+            "Umbrinoth: Marks timer is tighter now",
+            "Umbrinoth: portal bars say what's coming: Imp Portal, Fel Guard Portal, Felhunter Portal",
+            "Umbrinoth: Cave In is now a \"Stun Incoming\" special alert",
+            "Umbrinoth: Rain of Chaos bar is green and has a tick for every hit",
+            "Umbrinoth: Mark of Chaos / Mark of Doom large icons with air horn, \"Move Out\" on Doom",
+            "Umbrinoth: list of who has the marks",
+            "Umbrinoth: alarm beep when you stand in the Mark of Chaos fire",
+            "Umbrinoth: marks don't show twice in the debuff icons",
+            "Rain timer slightly adjusted"
+          ]
+        },
+        {
+          "version": "v1.0.8",
+          "date": "2026-12-19",
+          "notes": [
+            "Sonya: fixed the fake Enveloping Shadows alerts, they were also wiping the kick/fan/mark timers after intermission",
+            "Sonya: barrage bars don't break if one gets missed",
+            "Del'lynar: Orb is now a red bar with the target on it, plus a prewarn and TTS",
+            "Del'lynar: waves get a 5s prewarn and a \"move to the sides\" TTS",
+            "Del'lynar: added a timer for the adds blinking",
+            "Ravus: MC prewarn (3s) and a text when it goes out",
+            "Ravus: Passion Nova timer was running late, fixed",
+            "Umbrinoth: Slash prewarn that stays up until the cast",
+            "Umbrinoth: Rain of Chaos text + TTS, Cave In cast bar",
+            "Timers retuned from this weeks logs"
+          ]
+        },
+        {
           "version": "v1.0.7",
           "date": "2026-12-17",
           "notes": [
@@ -1115,6 +1196,23 @@
           "notes": [
             "Updated to work in Raids",
             "Added lots more Zones"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/dispel glows.txt": {
+      "name": "Dispel Glows",
+      "group": "Forever",
+      "path": "files/Forever/Dispel Glows.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-19",
+          "notes": [
+            "Glows the Frame of Debuffs based on their type.",
+            "Loads only for the RAID LEADER and for the Classes which can remove the Debuffs.",
+            "Note from Fojji:",
+            "Many raid frames do this, and have overlay; however, I felt they are not super noticeable. The glow stands out much better, and makes it a lot easier to identify who has Debuffs in the Raid. If you're comfy with your dispelling, no need; but it stood out to me for both myself and others I've played with that noticing debuffs is a bit harder with just the indicator / frame border approach. Install as you wish!"
           ]
         }
       ]
