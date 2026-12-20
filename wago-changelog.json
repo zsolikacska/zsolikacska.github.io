@@ -35,6 +35,15 @@
       "path": "files/Forever/Clickable Consumes.txt",
       "history": [
         {
+          "version": "v1.1.3",
+          "date": "2026-12-20",
+          "notes": [
+            "New setting \"Show all Consumes in Bag\", on by default. The bar now shows every consumable in your bags, not just the ones ticked in your profile",
+            "Added Clam Linguine, Undermine Clam Chowder and Dragonbreath Chili",
+            "Shamans now get sharpening stones and weightstones on the default profile"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "date": "2026-12-19",
           "notes": [
@@ -120,6 +129,15 @@
       "group": "Forever",
       "path": "files/Forever/classes/mage.txt",
       "history": [
+        {
+          "version": "v1.1.3",
+          "date": "2026-12-20",
+          "notes": [
+            "Add Combustion to tracked buffs",
+            "Fix Pyroblast Glow Background",
+            "The Mana Gem Icon on Bars now follows your strongest Gem made dynamically"
+          ]
+        },
         {
           "version": "v1.1.1",
           "date": "2026-11-29",
@@ -540,6 +558,16 @@
       "path": "files/Forever/Consume Reminders.txt",
       "history": [
         {
+          "version": "v1.0.12",
+          "date": "2026-12-20",
+          "notes": [
+            "Now follows \"Show all Consumes in Bag\" from Clickable Consumes, so you get reminded for anything in your bags",
+            "Sharpening stone reminder now works for Shamans on the default profile",
+            "Default profiles now include the Spirit crit elixirs (Whale and Sages) for casters, hunters, paladins, enhancement and feral",
+            "Added Clam Linguine, Undermine Clam Chowder and Dragonbreath Chili"
+          ]
+        },
+        {
           "version": "v1.0.11",
           "date": "2026-12-09",
           "notes": [
@@ -621,6 +649,13 @@
       "group": "Forever",
       "path": "files/Forever/Numen - Essentials.txt",
       "history": [
+        {
+          "version": "v1.0.4",
+          "date": "2026-12-20",
+          "notes": [
+            "Resurrection Bars now properly show the player > target"
+          ]
+        },
         {
           "version": "v1.0.3",
           "date": "2026-12-19",
@@ -718,6 +753,17 @@
       "group": "Forever",
       "path": "files/Forever/hyjal.txt",
       "history": [
+        {
+          "version": "v1.3.1",
+          "date": "2026-12-20",
+          "notes": [
+            "Battalion: BOULDER CASTING alert + TTS when Basaltus throws a boulder",
+            "Ala'ro: Bear Timer minor adjustments",
+            "Ala'ro: Debilitate is now called Druids of the Talon and keeps repeating every 29~",
+            "Trash: sound when you stand in Rain of Arrows",
+            "New flight timer bar for the gossip flights"
+          ]
+        },
         {
           "version": "v1.3.0",
           "date": "2026-12-19",
@@ -1213,6 +1259,40 @@
             "Loads only for the RAID LEADER and for the Classes which can remove the Debuffs.",
             "Note from Fojji:",
             "Many raid frames do this, and have overlay; however, I felt they are not super noticeable. The glow stands out much better, and makes it a lot easier to identify who has Debuffs in the Raid. If you're comfy with your dispelling, no need; but it stood out to me for both myself and others I've played with that noticing debuffs is a bit harder with just the indicator / frame border approach. Install as you wish!"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/town consumes helper.txt": {
+      "name": "Town Consumes Helper",
+      "group": "Forever",
+      "path": "files/Forever/Town Consumes Helper.txt",
+      "history": [
+        {
+          "version": "v1.0.3",
+          "date": "2026-12-20",
+          "notes": [
+            "Added Clam Linguine, Undermine Clam Chowder and Dragonbreath Chili to Food Buffs"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/flavour set swapper.txt": {
+      "name": "Flavour Set Swapper",
+      "group": "Forever",
+      "path": "files/Forever/Flavour Set Swapper.txt",
+      "history": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Pops up a clickable icon when you have a gear set that matches your target's mob type (Humanoids, Beasts, Undead, etc)",
+            "Does the same for the biome of the zone you're in (Forest, Underground, etc)",
+            "Click the icon to equip the set. Only shows out of combat, and only for sets you aren't already wearing",
+            "Works with Fojji - Equipment Manager, so you get the \"Equipped\" text when the swap goes through",
+            "Notes:",
+            "Name your sets exactly like the lists in Custom Options (Humanoids, Beasts, Forest, and so on), that's how it finds them. Biome sets REQUIRE Fojji - Biome Tracker",
+            "If you run both mob type and biome sets, there's a priority setting for which one wins"
           ]
         }
       ]
