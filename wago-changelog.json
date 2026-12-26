@@ -338,6 +338,15 @@
       "path": "files/Forever/classes/priest.txt",
       "history": [
         {
+          "version": "v1.1.3",
+          "date": "2026-12-26",
+          "notes": [
+            "Shadowform reminder only when knowing shadowform",
+            "Mind Flay ticks fixed for all Mind Flay ranks",
+            "Vampiric Embrace condition fixed"
+          ]
+        },
+        {
           "version": "v1.1.2",
           "date": "2026-12-12",
           "notes": [
@@ -708,6 +717,13 @@
       "path": "files/Forever/API Role.txt",
       "history": [
         {
+          "version": "v1.0.1",
+          "date": "2026-12-26",
+          "notes": [
+            "Fix LUA Error"
+          ]
+        },
+        {
           "version": "v1.0.0",
           "date": "2026-12-09",
           "notes": [
@@ -753,6 +769,30 @@
       "group": "Forever",
       "path": "files/Forever/hyjal.txt",
       "history": [
+        {
+          "version": "v1.3.3",
+          "date": "2026-12-26",
+          "notes": [
+            "Wild King: text for who gets fixated, and a big \"FIXATE ON YOU\" with a voice call if it's you",
+            "Wild King: Beast Form and Human Form timers and texts",
+            "Wild King: Silken Tombs text + TTS",
+            "Wild King: Next Fixate timer, and a Pools timer for the last phase",
+            "Wild King: \"MOVE - POOL\" when you stand in one",
+            "Wild King: Wild Form timer right before he starts it",
+            "Wild King: some Savage Slams were not called, fixed. Slam timer is tighter too",
+            "Wild King: removed the Dreamfall and Convoke timers, they don't come at a set time anymore",
+            "Ala'ro: Lucent Beam now has its own timer for Aelandra and Sylandris, and it goes away when she dies",
+            "Ala'ro: Cyclone, Crystallize and Prismatic Affliction timers",
+            "Stillwind: Serrated Barb timer updated, and it now covers the whole fight"
+          ]
+        },
+        {
+          "version": "v1.3.2",
+          "date": "2026-12-26",
+          "notes": [
+            "Hide Mistletoe with some tech"
+          ]
+        },
         {
           "version": "v1.3.1",
           "date": "2026-12-20",
@@ -1034,6 +1074,25 @@
       "group": "Forever",
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
+        {
+          "version": "v1.0.12",
+          "date": "2026-12-26",
+          "notes": [
+            "Well of Sorrow: berserk is now 5 min",
+            "Sonya: Fan of Knives timer updated",
+            "Sonya: 6:30 berserk timer",
+            "Sonya: air horn when Mark of the Raven is on you",
+            "Umbrinoth: \"EXPLOSION - MOVE\" text + TTS when an imp is about to blow up next to you"
+          ]
+        },
+        {
+          "version": "v1.0.11",
+          "date": "2026-12-21",
+          "notes": [
+            "Hide mistletoe",
+            "Improvements to Bosses 6/7/8"
+          ]
+        },
         {
           "version": "v1.0.9",
           "date": "2026-12-19",
