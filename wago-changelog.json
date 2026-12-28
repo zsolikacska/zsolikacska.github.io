@@ -770,6 +770,21 @@
       "path": "files/Forever/hyjal.txt",
       "history": [
         {
+          "version": "v1.3.4",
+          "date": "2026-12-28",
+          "notes": [
+            "Wild King: large icon when a spirit fixates you",
+            "Wild King: list of everyone who is fixated",
+            "Anara: list of everyone with Lunar Mark or Umbral Mark",
+            "Decay: improved how the Mycosis icon and list pick up the debuff",
+            "Debuff icons for boss mechanics now all sit in the Large Icons spot, with a new look",
+            "All prewarnings now show 5 seconds before",
+            "If a timer moves after its prewarning, you now get the prewarning again",
+            "Ala'ro: new Faerie Fire timer in the last phase",
+            "Kathris: fixed the second Shrouding Bolt timer, it was about 5 seconds too early"
+          ]
+        },
+        {
           "version": "v1.3.3",
           "date": "2026-12-26",
           "notes": [
@@ -1075,6 +1090,26 @@
       "path": "files/Forever/barrowdeeps.txt",
       "history": [
         {
+          "version": "v1.0.13",
+          "date": "2026-12-28",
+          "notes": [
+            "Well of Sorrow: Power Overwhelming on you shows again, now as a large icon with stacks",
+            "Well of Sorrow: list of everyone with Power Overwhelming and their stacks",
+            "Ravus and Darlissa: \"Dropping Pool\" circle when you have Out With a Bang, and a list of everyone who has it",
+            "Mark of the Raven: icon when it's on you, and a list of everyone who has it. Works on Son'ya and on trash",
+            "Umbrinoth: new look for the Mark of Chaos and Mark of Doom icons",
+            "All prewarnings now show 5 seconds before",
+            "If a timer moves after its prewarning, you now get the prewarning again",
+            "Del'lynar: \"Orb Soon\" text and voice start at 5 seconds",
+            "Son'ya: Enveloping Shadows now has a bar. She casts it at 75%, 50% and 25%, so the bar counts down her health instead of seconds",
+            "Son'ya: \"Enveloping Shadows Soon\" warning shortly before each one",
+            "Son'ya: Forceful Kick timer now shows for everyone, not just tanks and healers",
+            "Son'ya: Kick, Fan and Fixates timers show right away after Enveloping Shadows starts",
+            "Chillhowl: Rime Slam and Snowlder Toss now have a timer for every cast, not just the first few",
+            "Chillhowl: Stalagmite Upheaval timer after each Frigid Squall"
+          ]
+        },
+        {
           "version": "v1.0.12",
           "date": "2026-12-26",
           "notes": [
@@ -1352,6 +1387,27 @@
             "Notes:",
             "Name your sets exactly like the lists in Custom Options (Humanoids, Beasts, Forest, and so on), that's how it finds them. Biome sets REQUIRE Fojji - Biome Tracker",
             "If you run both mob type and biome sets, there's a priority setting for which one wins"
+          ]
+        }
+      ]
+    },
+    "v2|forever|files/forever/time to kill.txt": {
+      "name": "Time To Kill",
+      "group": "Forever",
+      "path": "files/Forever/Time To Kill.txt",
+      "history": [
+        {
+          "version": "v1.0.1",
+          "date": "2026-12-28",
+          "notes": [
+            "It's considerably more smoothed out"
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "Calculates TTK on Targets"
           ]
         }
       ]
