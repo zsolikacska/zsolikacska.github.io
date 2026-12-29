@@ -1424,3 +1424,123 @@ details.category-block.version-accordion[open] > summary .category-toggle-indica
     }
 }
 
+
+
+/* ===== Wago navbar layout: logo left / navigation centered / snow right ===== */
+.navbar {
+    position: relative;
+    justify-content: space-between;
+}
+
+/* Keep the brand anchored to the left edge of the navbar container. */
+.navbar > a {
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Center the Fojji and Macros controls against the navbar itself. */
+.navbar > .nav-links {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xl);
+    margin: 0;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+/* The snow button occupies the far-right side on desktop. */
+.navbar #snowToggle {
+    margin-left: auto;
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.navbar .hamburger {
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Keep the centered navigation usable on phones and small tablets. */
+@media (max-width: 768px) {
+    .navbar {
+        gap: 0.65rem;
+    }
+
+    .navbar > .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        transform: none;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0.25rem;
+        padding: 0.85rem;
+        white-space: normal;
+        background: rgba(10, 10, 15, 0.98);
+        border: 1px solid rgba(0, 245, 255, 0.22);
+        border-top: 0;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+        z-index: 1001;
+    }
+
+    .navbar > .nav-links.nav-active {
+        display: flex;
+    }
+
+    .navbar > .nav-links li,
+    .navbar > .nav-links .nav-link {
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar > .nav-links .nav-link {
+        display: block;
+        padding: 0.75rem;
+    }
+
+    .navbar #snowToggle {
+        margin-left: auto;
+    }
+
+    .navbar .hamburger {
+        display: flex;
+        margin-left: 0.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 0 0.75rem;
+    }
+
+    .navbar > a .logo {
+        font-size: 1.12rem;
+        gap: 0.3rem;
+    }
+
+    .navbar > a .logo i {
+        font-size: 1.35rem;
+    }
+
+    .navbar #snowToggle {
+        padding: 6px 8px;
+        gap: 5px;
+        font-size: 0.72rem;
+    }
+
+    .navbar .hamburger {
+        margin-left: 0.1rem;
+    }
+}

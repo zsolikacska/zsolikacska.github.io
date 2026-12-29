@@ -9,6 +9,145 @@ document.addEventListener('DOMContentLoaded', function() {
         hamburger.classList.toggle('toggle');
     });
 
+
+    // Snowfall effect with a navigation-bar toggle. The setting is remembered locally.
+    const navbar = document.querySelector('.navbar');
+    if (navbar && !document.getElementById('snowToggle')) {
+        const snowToggle = document.createElement('button');
+        snowToggle.type = 'button';
+        snowToggle.id = 'snowToggle';
+        snowToggle.className = 'snow-toggle';
+        snowToggle.setAttribute('aria-pressed', 'false');
+        snowToggle.setAttribute('aria-label', 'Turn snowfall on');
+
+        const snowLayer = document.createElement('div');
+        snowLayer.id = 'snowfallLayer';
+        snowLayer.setAttribute('aria-hidden', 'true');
+        snowLayer.hidden = true;
+        document.body.appendChild(snowLayer);
+
+        const snowStyle = document.createElement('style');
+        snowStyle.id = 'wagoSnowfallStyles';
+        snowStyle.textContent = `
+            .snow-toggle {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                padding: 8px 12px;
+                border: 1px solid rgba(0, 245, 255, .35);
+                border-radius: 9px;
+                background: rgba(0, 245, 255, .06);
+                color: var(--text-secondary, #a1a1aa);
+                font: 600 0.82rem var(--font-secondary, 'Rajdhani', sans-serif);
+                letter-spacing: .06em;
+                text-transform: uppercase;
+                white-space: nowrap;
+                cursor: pointer;
+                transition: color .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease;
+            }
+            .snow-toggle:hover,
+            .snow-toggle[aria-pressed="true"] {
+                color: var(--primary-color, #00f5ff);
+                border-color: var(--primary-color, #00f5ff);
+                background: rgba(0, 245, 255, .12);
+                box-shadow: 0 0 14px rgba(0, 245, 255, .13);
+            }
+            .snow-toggle i { font-size: 1rem; }
+            #snowfallLayer {
+                position: fixed;
+                inset: 0;
+                z-index: 9998;
+                overflow: hidden;
+                pointer-events: none;
+                user-select: none;
+            }
+            #snowfallLayer[hidden] { display: none !important; }
+            #snowfallLayer .wago-snowflake {
+                position: absolute;
+                top: -12vh;
+                left: var(--snow-left);
+                color: rgba(239, 250, 255, var(--snow-opacity));
+                font-size: var(--snow-size);
+                line-height: 1;
+                text-shadow: 0 0 7px rgba(173, 230, 255, .32);
+                animation: wagoSnowFall var(--snow-duration) linear var(--snow-delay) infinite;
+                will-change: transform;
+            }
+            @keyframes wagoSnowFall {
+                0% { transform: translate3d(0, -12vh, 0) rotate(0deg); }
+                100% { transform: translate3d(var(--snow-drift), 112vh, 0) rotate(360deg); }
+            }
+            @media (max-width: 768px) {
+                .snow-toggle { padding: 7px 9px; font-size: .75rem; gap: 6px; }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                #snowfallLayer .wago-snowflake { animation-duration: 28s !important; }
+            }
+        `;
+        document.head.appendChild(snowStyle);
+
+        // Place the control in the same top navigation row, immediately before the hamburger.
+        const hamburgerButton = navbar.querySelector('.hamburger');
+        if (hamburgerButton) navbar.insertBefore(snowToggle, hamburgerButton);
+        else navbar.appendChild(snowToggle);
+
+        const snowflakes = ['❄', '❅', '❆', '·'];
+        function createSnowflakes() {
+            snowLayer.replaceChildren();
+            const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const count = reducedMotion ? 24 : 58;
+
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('span');
+                const duration = 11 + Math.random() * 13;
+                flake.className = 'wago-snowflake';
+                flake.textContent = snowflakes[Math.floor(Math.random() * snowflakes.length)];
+                flake.style.setProperty('--snow-left', (Math.random() * 100).toFixed(2) + '%');
+                flake.style.setProperty('--snow-size', (7 + Math.random() * 10).toFixed(1) + 'px');
+                flake.style.setProperty('--snow-opacity', (0.28 + Math.random() * 0.55).toFixed(2));
+                flake.style.setProperty('--snow-duration', duration.toFixed(2) + 's');
+                flake.style.setProperty('--snow-delay', (-Math.random() * duration).toFixed(2) + 's');
+                flake.style.setProperty('--snow-drift', ((Math.random() - 0.5) * 150).toFixed(0) + 'px');
+                snowLayer.appendChild(flake);
+            }
+        }
+
+        const snowStorageKey = 'wagoGamingHubSnowEnabled';
+        let snowEnabled = true;
+        try {
+            const savedSetting = localStorage.getItem(snowStorageKey);
+            if (savedSetting !== null) snowEnabled = savedSetting === 'true';
+        } catch (error) {
+            // Local storage may be unavailable; the toggle still works for this page view.
+        }
+
+        function setSnowEnabled(enabled) {
+            snowEnabled = Boolean(enabled);
+            if (snowEnabled) {
+                if (!snowLayer.childElementCount) createSnowflakes();
+                snowLayer.hidden = false;
+            } else {
+                snowLayer.hidden = true;
+            }
+
+            snowToggle.setAttribute('aria-pressed', String(snowEnabled));
+            snowToggle.setAttribute('aria-label', snowEnabled ? 'Turn snowfall off' : 'Turn snowfall on');
+            snowToggle.innerHTML = '<i class="fas fa-snowflake" aria-hidden="true"></i><span>Snow ' + (snowEnabled ? 'ON' : 'OFF') + '</span>';
+            try {
+                localStorage.setItem(snowStorageKey, String(snowEnabled));
+            } catch (error) {
+                // Ignore storage errors without interrupting the snowfall control.
+            }
+        }
+
+        snowToggle.addEventListener('click', function() {
+            setSnowEnabled(!snowEnabled);
+        });
+
+        setSnowEnabled(snowEnabled);
+    }
+
     // Smooth scrolling for navigation links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
